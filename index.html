@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft Luxury Plushie — From Blocks to Luxury</title>
+  <meta name="description" content="What started as a pixel world is now a refined collectible experience. Discover the limited edition premium Minecraft plushies.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Premium Preloader -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <div class="glow-orb-loader"></div>
+      <h2 class="loader-title">LOADING EXPERIENCE</h2>
+      <div class="progress-bar-container">
+        <div id="progress-bar"></div>
+      </div>
+      <div id="progress-text">0%</div>
+    </div>
+  </div>
+
+  <!-- Dynamic Background Ambient Orbs (Drifting Nebula) -->
+  <div class="ambient-glow-orb orb-1"></div>
+  <div class="ambient-glow-orb orb-2"></div>
+  <div class="ambient-glow-orb orb-3"></div>
+
+  <!-- Luxury Floating Navbar -->
+  <header class="luxury-navbar">
+    <div class="nav-container">
+      <div class="logo-area">
+        <img src="logo.png" alt="Minecraft Luxury Logo" class="nav-logo">
+        <span class="nav-brand-name">MINECRAFT LUXURY</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#hero-section" class="nav-link">OVERVIEW</a>
+        <a href="#intro-section" class="nav-link">PHILOSOPHY</a>
+        <a href="#features-section" class="nav-link">SPECIFICATIONS</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sticky Canvas Hero Section -->
+  <section id="hero-section">
+    <div class="canvas-container">
+      <canvas id="animation-canvas"></canvas>
+      
+      <!-- Cinematic Scroll-Linked Overlays (Apple Spec Style) -->
+      <div class="hero-overlay-text text-left" id="overlay-1">
+        <span class="overlay-tag">01 / ARCHITECTURE</span>
+        <h2 class="overlay-title">Crafted Solid Core</h2>
+        <p class="overlay-desc">Meticulously formed pixel-perfect geometry, rebuilt into solid form.</p>
+      </div>
+
+      <div class="hero-overlay-text text-right" id="overlay-2">
+        <span class="overlay-tag">02 / TOUCH SENSATION</span>
+        <h2 class="overlay-title">Refined Stitching</h2>
+        <p class="overlay-desc">Wrapped in premium soft-touch luxury fibers designed for collectors.</p>
+      </div>
+
+      <div class="hero-overlay-text text-center" id="overlay-3">
+        <span class="overlay-tag">03 / RARITY LEVEL</span>
+        <h2 class="overlay-title">Limited Collection</h2>
+        <p class="overlay-desc">A timeless physical masterpiece of the block universe.</p>
+      </div>
+    </div>
+    
+    <!-- Subtle luxury scroll indicator -->
+    <div class="scroll-indicator">
+      <span>SCROLL TO UNVEIL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Luxury Introduction -->
+  <section id="intro-section" class="scroll-reveal">
+    <div class="container">
+      <h2 class="intro-header scroll-reveal-child">From Blocks to Luxury</h2>
+      <p class="intro-description scroll-reveal-child">
+        What started as a pixel world is now a refined collectible experience. Every plushie is crafted to feel iconic, rare, and timeless.
+      </p>
+    </div>
+  </section>
+
+  <!-- High-End Feature Showcase -->
+  <section id="features-section" class="scroll-reveal">
+    <div class="container">
+      <div class="features-grid">
+        <!-- Card 1 -->
+        <div class="feature-card scroll-reveal-stagger" data-index="0">
+          <div class="card-border-glow"></div>
+          <div class="card-inner-glow"></div>
+          <h3 class="card-title">Crafted Precision</h3>
+          <p class="card-desc">
+            Every plush is designed with refined stitching, soft-touch materials, and collector-grade quality.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="feature-card scroll-reveal-stagger" data-index="1">
+          <div class="card-border-glow"></div>
+          <div class="card-inner-glow"></div>
+          <h3 class="card-title">Exclusive Collection Drops</h3>
+          <p class="card-desc">
+            Limited releases that make each plush a rare collectible piece within the Minecraft universe.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="feature-card scroll-reveal-stagger" data-index="2">
+          <div class="card-border-glow"></div>
+          <div class="card-inner-glow"></div>
+          <h3 class="card-title">Iconic Reimagined Design</h3>
+          <p class="card-desc">
+            Minecraft-inspired forms rebuilt into a luxury collectible aesthetic with premium detailing.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section id="cta-section" class="scroll-reveal">
+    <div class="container">
+      <button class="order-now-btn scroll-reveal-child" id="order-now">
+        <span class="btn-text">ORDER NOW</span>
+        <span class="btn-shine"></span>
+        <span class="btn-glow-border"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Luxury Footer with Logo and Copyright -->
+  <footer class="luxury-footer scroll-reveal">
+    <div class="container">
+      <div class="footer-logo-container scroll-reveal-child">
+        <img src="logo.png" alt="Minecraft Luxury Logo" class="footer-logo">
+      </div>
+      <p class="footer-copyright scroll-reveal-child">
+        &copy; 2026 premium Minecraft stiched plushies. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
